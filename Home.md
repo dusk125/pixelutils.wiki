@@ -1,4 +1,5 @@
 Available Tools:
 * [ID Generator](https://github.com/dusk125/pixelutils/wiki/ID-Generator)
-* [Ticker](https://github.com/dusk125/pixelutils/wiki/Ticker)
+* [Sprite Loader](https://github.com/dusk125/pixelutils/wiki/Sprite-Loader)
 * [Texture Packer](https://github.com/dusk125/pixelutils/wiki/Texture-Sprite-Packer)
+* [Ticker](https://github.com/dusk125/pixelutils/wiki/Ticker)
