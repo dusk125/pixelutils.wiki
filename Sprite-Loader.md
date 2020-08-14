@@ -1,4 +1,4 @@
-Just a simple sprite loader based on the Pixel example.
+Just a simple sprite loader based on the [Pixel example](https://github.com/faiface/pixel/wiki/Drawing-a-Sprite).
 
 ## Loading a sprite into a pixel.Sprite
 ```golang
